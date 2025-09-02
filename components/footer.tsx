@@ -87,7 +87,7 @@ export function Footer() {
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-accent/5 to-secondary/5 animate-gradient-x"></div>
 
-        <footer className="relative bg-gradient-to-br from-muted/80 via-background/90 to-muted/80 backdrop-blur-sm border-t border-border/50">
+        <footer className="relative bg-gradient-to-br from-muted/80 via-background/90 to-muted/80 backdrop-blur-sm border-t border-gray-200/50">
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
             {[...Array(20)].map((_, i) => (
               <div
@@ -180,7 +180,7 @@ export function Footer() {
               ))}
             </div>
 
-            <div className="mt-16 pt-8 border-t border-gradient-to-r from-transparent via-border to-transparent">
+            <div className="mt-16 pt-8 border-t border-gray-200/30">
               <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
                 <div className="flex flex-col sm:flex-row items-center gap-4">
                   <p className="text-sm text-muted-foreground font-body">© 2024 ImageURL Pro. All rights reserved.</p>

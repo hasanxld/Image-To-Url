@@ -19,7 +19,7 @@ export default function FeaturesPage() {
           </div>
 
           <div className="grid gap-8 md:grid-cols-2">
-            <div className="bg-card p-8 border border-border group hover:border-primary/50 transition-colors">
+            <div className="bg-card p-8 border border-gray-200 group hover:border-primary/50 transition-colors">
               <div className="w-12 h-12 bg-primary/10 text-primary mb-4 flex items-center justify-center group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
@@ -42,7 +42,7 @@ export default function FeaturesPage() {
               </ul>
             </div>
 
-            <div className="bg-card p-8 border border-border group hover:border-primary/50 transition-colors">
+            <div className="bg-card p-8 border border-gray-200 group hover:border-primary/50 transition-colors">
               <div className="w-12 h-12 bg-primary/10 text-primary mb-4 flex items-center justify-center group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
@@ -65,7 +65,7 @@ export default function FeaturesPage() {
               </ul>
             </div>
 
-            <div className="bg-card p-8 border border-border group hover:border-primary/50 transition-colors">
+            <div className="bg-card p-8 border border-gray-200 group hover:border-primary/50 transition-colors">
               <div className="w-12 h-12 bg-primary/10 text-primary mb-4 flex items-center justify-center group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
@@ -88,7 +88,7 @@ export default function FeaturesPage() {
               </ul>
             </div>
 
-            <div className="bg-card p-8 border border-border group hover:border-primary/50 transition-colors">
+            <div className="bg-card p-8 border border-gray-200 group hover:border-primary/50 transition-colors">
               <div className="w-12 h-12 bg-primary/10 text-primary mb-4 flex items-center justify-center group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
@@ -112,7 +112,7 @@ export default function FeaturesPage() {
             </div>
           </div>
 
-          <div className="mt-16 bg-muted/30 border border-border p-8">
+          <div className="mt-16 bg-muted/30 border border-gray-200 p-8">
             <h2 className="text-2xl font-heading font-bold text-foreground mb-4 text-center">
               Powered by Advanced API Integration
             </h2>

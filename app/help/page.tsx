@@ -18,7 +18,7 @@ export default function HelpPage() {
           </div>
 
           <div className="space-y-8">
-            <div className="bg-card border border-border p-6">
+            <div className="bg-card border border-gray-200 p-6">
               <h2 className="text-2xl font-heading font-bold text-foreground mb-4 flex items-center gap-3">
                 <svg className="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
@@ -47,7 +47,7 @@ export default function HelpPage() {
               </div>
             </div>
 
-            <div className="bg-card border border-border p-6">
+            <div className="bg-card border border-gray-200 p-6">
               <h2 className="text-2xl font-heading font-bold text-foreground mb-4 flex items-center gap-3">
                 <svg className="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
@@ -87,7 +87,7 @@ export default function HelpPage() {
               </div>
             </div>
 
-            <div className="bg-card border border-border p-6">
+            <div className="bg-card border border-gray-200 p-6">
               <h2 className="text-2xl font-heading font-bold text-foreground mb-4 flex items-center gap-3">
                 <svg className="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
@@ -101,7 +101,7 @@ export default function HelpPage() {
               </h2>
               <div className="space-y-4 text-muted-foreground font-body leading-relaxed">
                 <p>After uploading, you'll receive multiple URL formats for each image:</p>
-                <div className="bg-muted/30 p-4 border border-border">
+                <div className="bg-muted/30 p-4 border border-gray-200">
                   <p>
                     <strong>Direct Image URL:</strong> Perfect for embedding in websites, emails, or applications.
                   </p>

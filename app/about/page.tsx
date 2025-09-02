@@ -27,7 +27,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-card border border-border p-8 text-center">
+            <div className="bg-card border border-gray-200 p-8 text-center">
               <div className="w-20 h-20 bg-primary/10 text-primary mx-auto mb-4 flex items-center justify-center">
                 <svg className="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
@@ -39,15 +39,15 @@ export default function AboutPage() {
           </div>
 
           <div className="grid gap-6 md:grid-cols-3 mb-12">
-            <div className="text-center bg-muted/30 p-6 border border-border">
+            <div className="text-center bg-muted/30 p-6 border border-gray-200">
               <div className="text-3xl font-heading font-black text-primary mb-2">99.9%</div>
               <div className="text-sm font-body text-muted-foreground">Uptime Guarantee</div>
             </div>
-            <div className="text-center bg-muted/30 p-6 border border-border">
+            <div className="text-center bg-muted/30 p-6 border border-gray-200">
               <div className="text-3xl font-heading font-black text-primary mb-2">1M+</div>
               <div className="text-sm font-body text-muted-foreground">Images Processed</div>
             </div>
-            <div className="text-center bg-muted/30 p-6 border border-border">
+            <div className="text-center bg-muted/30 p-6 border border-gray-200">
               <div className="text-3xl font-heading font-black text-primary mb-2">32MB</div>
               <div className="text-sm font-body text-muted-foreground">Max File Size</div>
             </div>

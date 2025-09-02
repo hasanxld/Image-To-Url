@@ -14,7 +14,7 @@ export function ProgressTracker({ uploads }: ProgressTrackerProps) {
   return (
     <div className="space-y-4">
       {activeUploads.map((upload) => (
-        <div key={upload.id} className="bg-card border border-border p-4">
+        <div key={upload.id} className="bg-card border border-gray-200 p-4">
           <div className="flex items-center justify-between mb-2">
             <div className="flex items-center gap-3">
               <div className="w-8 h-8 bg-muted flex items-center justify-center">
@@ -51,7 +51,7 @@ export function ProgressTracker({ uploads }: ProgressTrackerProps) {
 
       {/* Overall Progress Summary */}
       {activeUploads.length > 1 && (
-        <div className="bg-muted/50 border border-border p-4">
+        <div className="bg-muted/50 border border-gray-200 p-4">
           <div className="flex items-center justify-between">
             <p className="font-body font-medium text-foreground">Processing {activeUploads.length} images...</p>
             <div className="flex items-center gap-2">

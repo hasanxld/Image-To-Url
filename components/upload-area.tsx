@@ -15,7 +15,7 @@ export function UploadArea({ getRootProps, getInputProps, isDragActive, isDisabl
     <div
       {...getRootProps()}
       className={`
-        relative border-2 border-dashed border-border bg-card p-12 text-center cursor-pointer
+        relative border-2 border-dashed border-gray-300 bg-card p-12 text-center cursor-pointer
         transition-all duration-300 ease-in-out
         ${isDragActive ? "border-primary bg-primary/5 scale-105" : "hover:border-primary/50 hover:bg-muted/50"}
         ${isDisabled ? "opacity-50 cursor-not-allowed" : ""}

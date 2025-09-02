@@ -37,7 +37,7 @@ export function ResultsDisplay({ uploads }: ResultsDisplayProps) {
           const { result } = upload
 
           return (
-            <div key={upload.id} className="bg-card border border-border p-4 space-y-4">
+            <div key={upload.id} className="bg-card border border-gray-200 p-4 space-y-4">
               {/* Image Preview */}
               <div className="aspect-video bg-muted flex items-center justify-center overflow-hidden">
                 <img
@@ -64,7 +64,7 @@ export function ResultsDisplay({ uploads }: ResultsDisplayProps) {
                     type="text"
                     value={result.data.url}
                     readOnly
-                    className="flex-1 px-3 py-2 text-sm bg-input border border-border text-foreground font-mono truncate"
+                    className="flex-1 px-3 py-2 text-sm bg-input border border-gray-200 text-foreground font-mono truncate"
                   />
                   <Button
                     size="sm"
@@ -103,7 +103,7 @@ export function ResultsDisplay({ uploads }: ResultsDisplayProps) {
                           type="text"
                           value={result.data.url_viewer}
                           readOnly
-                          className="flex-1 px-2 py-1 text-xs bg-input border border-border text-foreground font-mono truncate"
+                          className="flex-1 px-2 py-1 text-xs bg-input border border-gray-200 text-foreground font-mono truncate"
                         />
                         <Button
                           size="sm"
@@ -122,7 +122,7 @@ export function ResultsDisplay({ uploads }: ResultsDisplayProps) {
                           type="text"
                           value={result.data.thumb.url}
                           readOnly
-                          className="flex-1 px-2 py-1 text-xs bg-input border border-border text-foreground font-mono truncate"
+                          className="flex-1 px-2 py-1 text-xs bg-input border border-gray-200 text-foreground font-mono truncate"
                         />
                         <Button
                           size="sm"
